@@ -1,0 +1,12 @@
+{
+  "name": "@darwinian/researcher",
+  "version": "0.1.0",
+  "description": "Composable research role: investigate one angle and return sourced findings. A deep-research panel role; reusable standalone. Skill-only, no MCP servers.",
+  "stability": "experimental",
+  "skills": {
+    "include": [
+      "researcher"
+    ]
+  },
+  "servers": {}
+}
